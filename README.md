@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [matteyeux](https://github.com/matteyeux) project's [libusb](https://github.com/matteyeux/libusb). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LGPL-2.1 license is kept unchanged.
+
 # libusb
 
 [![Build Status](https://travis-ci.org/libusb/libusb.svg?branch=master)](https://travis-ci.org/libusb/libusb)
